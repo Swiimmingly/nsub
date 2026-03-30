@@ -1,0 +1,6 @@
+flask==3.1.0
+sqlalchemy==2.0.36
+bcrypt==4.2.1
+python-dotenv==1.0.1
+python-dateutil==2.9.0
+pytest==8.3.4
